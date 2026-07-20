@@ -108,3 +108,16 @@ Skills Demonstrated
 •	Working with Dates and Time Series
 
 
+
+Related Projects :
+
+SQL Analysis (MySQL)
+
+Repository: https://github.com/Hari9747/SQL_customer_sales_and_marketing.git
+
+Power Bi (Dashboard)
+
+Repository:
+https://github.com/Hari9747/Customer_sales_and_marketing_analysis_Powerbi.git
+
+
